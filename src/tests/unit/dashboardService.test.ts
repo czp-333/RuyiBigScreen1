@@ -2,7 +2,7 @@ import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { fetchDashboardData, getDataSourceMode } from '@/services/dashboardService'
 
 vi.mock('@/mocks/dashboardMock', () => ({
-  dashboardMock: () => ({
+  dashboardMock: async () => ({
     summary: { visits: 1000, orders: 200, activeUsers: 50, healthScore: 98 },
     trend: [],
     categories: [],
